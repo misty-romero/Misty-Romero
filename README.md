@@ -6,11 +6,13 @@
 ---
 
 ### 🧠 A Bit About Me  
+
 I’m still working and learning as a programmer, but what really draws my attention to Computer Science is the *logic* and *problem-solving* behind it. I love figuring out *why* things work the way they do and finding ways to make systems more efficient, reliable, and user-friendly.  
 
 ---
 
 ## 💼 Current and Past Projects.
+
 -**BioBot (AI Wellness Chatbot)** - *September- December*
   I helped design the UML diagrams (use case, class, sequence), defined user interactions, and helped present the system’s architecture.
 - **Movie Booking Website (Software Engineering)** - *March- May*
@@ -23,11 +25,13 @@ I’m still working and learning as a programmer, but what really draws my atten
 ---
 
 ## 🌱 Currently learning
-  I am trying to explore cybersecurity fundamentals, IT troubleshooting, and system networking concepts.
+
+  I am looking to explore cybersecurity fundamentals, IT troubleshooting, and system networking concepts.
 
 ---
 
 ## 🤔 Working Towards
+
 - Strengthening my coding foundations that include Java, Python, and SQL.
 - Learning more about network systems and vulnerability analysis  
 - Building real-world experience and continuing to grow in this field  
@@ -35,9 +39,10 @@ I’m still working and learning as a programmer, but what really draws my atten
 ---
 
 ## 📫 How to reach me:
-**email:** mistyromero50@gmail.com
-**GitHub:** [@misty-romero](https://github.com/misty-romero)  
-**LinkedIn:** [@Misty Romero Gutierrez](https://www.linkedin.com/in/misty-romero-gutierrez/))  
+
+-**email:** mistyromero50@gmail.com
+-**GitHub:** [@misty-romero](https://github.com/misty-romero)  
+-**LinkedIn:** [@Misty Romero Gutierrez](https://www.linkedin.com/in/misty-romero-gutierrez/))  
 
 
 ---
