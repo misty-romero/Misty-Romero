@@ -13,7 +13,7 @@ I’m still working and learning as a programmer, but what really draws my atten
 
 ## 💼 Current and Past Projects.
 
--**BioBot (AI Wellness Chatbot)** - *September- December*
+- **BioBot (AI Wellness Chatbot)** - *September- December*
   I helped design the UML diagrams (use case, class, sequence), defined user interactions, and helped present the system’s architecture.
 - **Movie Booking Website (Software Engineering)** - *March- May*
   I helped build the front-end interface with HTML/CSS and did the UML documentation and user flow design.
@@ -40,9 +40,9 @@ I’m still working and learning as a programmer, but what really draws my atten
 
 ## 📫 How to reach me:
 
--**email:** mistyromero50@gmail.com
--**GitHub:** [@misty-romero](https://github.com/misty-romero)  
--**LinkedIn:** [@Misty Romero Gutierrez](https://www.linkedin.com/in/misty-romero-gutierrez/))  
+- **email:** mistyromero50@gmail.com
+- **GitHub:** [@misty-romero](https://github.com/misty-romero)  
+- **LinkedIn:** [@Misty Romero Gutierrez](https://www.linkedin.com/in/misty-romero-gutierrez/))  
 
 
 ---
